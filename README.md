@@ -16,7 +16,7 @@
 autokz_pipeline.py                  # единый скрипт очистки и анализа
 autokz_analysis.ipynb               # ноутбук: ход работы, проверки, графики, выводы
 requirements.txt                    # зависимости
-data/autokz2019-1.csv               # сырые данные
+autokz2019_raw.csv               # сырые данные
 output/
   clean_sales_kazakhstan_2019.csv        # очищенный датасет для BI (все строки + флаг is_duplicate)
   clean_sales_kazakhstan_2019_dedup.csv  # версия без явных дубликатов (строгий режим задания)
